@@ -12,5 +12,12 @@ pipeline {
                 }
             }
         }
+        stage("Deploy Se Liga Dev"){
+            steps {
+                script {
+                    sh './deploy.sh'
+                }
+            }
+        }
     }
 }
