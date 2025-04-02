@@ -3,9 +3,6 @@ set -e # Faz o script parar no primeiro erro
 
 echo "🚀 Iniciando deploy..."
 
-# Atualiza o código
-git pull origin main
-
 # Instala dependências
 npm ci
 
