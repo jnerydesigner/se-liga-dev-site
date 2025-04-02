@@ -12,13 +12,6 @@ pipeline {
                 }
             }
         }
-        stage('Install PM2') {
-            steps {
-                script {
-                    sh 'npm install pm2 -g'
-                }
-            }
-        }
         stage("Deploy Se Liga Dev"){
             steps {
                 script {
