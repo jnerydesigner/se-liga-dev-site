@@ -4,7 +4,8 @@ function App() {
       <h1 className="text-5xl font-bold text-blue-600 mb-4">Se Liga Dev</h1>
 
       <p className="text-xl text-gray-700 mb-6">
-        Estamos trabalhando duro para trazer o melhor conteúdo para você!
+        Estamos trabalhando duro para trazer o melhor conteúdo para você! E
+        Agora com automação
       </p>
       <p className="text-lg text-gray-500">
         Nosso site está em construção. Volte em breve!
