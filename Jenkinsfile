@@ -12,6 +12,14 @@ pipeline {
                 }
             }
         }
+         stage("Configurando Permissões"){
+            steps {
+                script {
+                    sh 'sudo chown -R jenkins:jenkins /var/lib/jenkins/workspace/SeLigaDevSite'
+                }
+            }
+        }
+
         stage("Deploy Se Liga Dev"){
             steps {
                 script {
