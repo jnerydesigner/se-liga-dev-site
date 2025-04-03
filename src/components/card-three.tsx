@@ -12,7 +12,7 @@ export const RecentPosts: React.FC<Props> = ({ heroTitle, colorName }) => {
   return (
     <div
       className={twMerge(
-        "w-full h-[auto] flex justify-center items-center flex-col p-2",
+        "w-full h-[500px] flex justify-center items-center flex-col p-2",
         colorName
       )}
     >
@@ -27,8 +27,8 @@ export const RecentPosts: React.FC<Props> = ({ heroTitle, colorName }) => {
           </Link>
         </div>
       </div>
-      <div className="grid grid-cols-3 gap-6 w-6xl mx-auto my-auto p-6 ">
-        <div className="h-[380px] rounded-lg overflow-hidden">
+      <div className="h-full grid grid-cols-3 gap-6 w-6xl mx-auto p-6">
+        <div className="h-full rounded-lg bg-black/40">
           <div className="h-[100] w-full">
             <img
               src="/tec2.jpg"
@@ -36,7 +36,7 @@ export const RecentPosts: React.FC<Props> = ({ heroTitle, colorName }) => {
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="inset-0 bg-black/40 flex flex-col justify-end p-4 text-white">
+          <div className="flex flex-col justify-end p-4 text-white">
             <span className="text-sm">Travel — 17 Feb, 2024</span>
             <h2 className="text-lg font-bold">
               How to Travel Like a Local: Insider Tips
@@ -44,7 +44,7 @@ export const RecentPosts: React.FC<Props> = ({ heroTitle, colorName }) => {
           </div>
         </div>
 
-        <div className="h-[380px] rounded-lg overflow-hidden">
+        <div className="h-full rounded-lg bg-black/40">
           <div className="h-[100] w-full">
             <img
               src="/tec2.jpg"
@@ -52,7 +52,7 @@ export const RecentPosts: React.FC<Props> = ({ heroTitle, colorName }) => {
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="inset-0 bg-black/40 flex flex-col justify-end p-4 text-white">
+          <div className="flex flex-col justify-end p-4 text-white">
             <span className="text-sm">Travel — 17 Feb, 2024</span>
             <h2 className="text-lg font-bold">
               How to Travel Like a Local: Insider Tips
@@ -60,7 +60,7 @@ export const RecentPosts: React.FC<Props> = ({ heroTitle, colorName }) => {
           </div>
         </div>
 
-        <div className="h-[380px] rounded-lg overflow-hidden">
+        <div className="h-full rounded-lg bg-black/40">
           <div className="h-[100] w-full">
             <img
               src="/tec2.jpg"
@@ -68,7 +68,7 @@ export const RecentPosts: React.FC<Props> = ({ heroTitle, colorName }) => {
               className="w-full h-full object-cover"
             />
           </div>
-          <div className="inset-0 bg-black/40 flex flex-col justify-end p-4 text-white">
+          <div className="flex flex-col justify-end p-4 text-white">
             <span className="text-sm">Travel — 17 Feb, 2024</span>
             <h2 className="text-lg font-bold">
               How to Travel Like a Local: Insider Tips
