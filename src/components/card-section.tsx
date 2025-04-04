@@ -1,6 +1,6 @@
 export const CardSection = () => {
   return (
-    <div className="grid grid-cols-3 gap-6 w-6xl mx-auto p-6">
+    <div className="flex justify-center items-center flex-col md:grid md:grid-cols-3 gap-6 md:w-6xl mx-auto p-6">
       {/* Card Principal */}
       <div className="relative col-span-2 row-span-2 h-[400px] rounded-lg overflow-hidden">
         <img src="/tec1.jpeg" alt="AI" className="w-full h-full object-cover" />
