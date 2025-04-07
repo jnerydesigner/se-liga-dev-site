@@ -1,3 +1,5 @@
+import { Link } from "react-router";
+
 export const CardSection = () => {
   return (
     <div className="flex justify-center items-center flex-col md:grid md:grid-cols-3 gap-6 md:w-6xl mx-auto p-6">
@@ -9,6 +11,7 @@ export const CardSection = () => {
           <h2 className="text-2xl font-bold">
             How AI is Changing the Way We Work and Live
           </h2>
+          <Link to="/post">Leia Mais</Link>
         </div>
       </div>
 
@@ -24,6 +27,7 @@ export const CardSection = () => {
           <h2 className="text-lg font-bold">
             How to Travel Like a Local: Insider Tips
           </h2>
+          <Link to="/post">Leia Mais</Link>
         </div>
       </div>
 
@@ -37,8 +41,9 @@ export const CardSection = () => {
         <div className="absolute inset-0 bg-black/40 flex flex-col justify-end p-4 text-white">
           <span className="text-sm">Lifestyle — 17 Feb, 2024</span>
           <h2 className="text-lg font-bold">
-            5 Daily Habits for a More Productive Life
+            5 dias de produtividade na sua vida
           </h2>
+          <Link to="/post">Leia Mais</Link>
         </div>
       </div>
     </div>

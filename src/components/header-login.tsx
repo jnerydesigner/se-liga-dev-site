@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import { Button } from "./ui/button";
 import { Menu, Search } from "lucide-react";
 
@@ -18,7 +19,9 @@ export const HeaderLogin = () => {
           <Search size={24} />
         </Button>
       </div>
-      <h1 className="text-2xl md:text-3xl font-bold">SELIGADEV</h1>
+      <Link to="/">
+        <h1 className="text-2xl md:text-3xl font-bold">SELIGADEV</h1>
+      </Link>
       <Button
         variant="ghost"
         className="bg-midnight-blue text-white cursor-pointer hover:bg-wet-asphalt hover:text-white h-[50px] w-auto"
